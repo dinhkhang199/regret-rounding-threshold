@@ -1,0 +1,22 @@
+{
+  "scope": "fresh processes, same machine and interpreter, six smoke examples",
+  "runs": [
+    {
+      "seed": "0",
+      "sha256": "1f05c1c4d2887ec1555ac145cc3c2137c995ca9c3e36e2c715739429b0328950"
+    },
+    {
+      "seed": "1",
+      "sha256": "1f05c1c4d2887ec1555ac145cc3c2137c995ca9c3e36e2c715739429b0328950"
+    },
+    {
+      "seed": "42",
+      "sha256": "1f05c1c4d2887ec1555ac145cc3c2137c995ca9c3e36e2c715739429b0328950"
+    },
+    {
+      "seed": "12345",
+      "sha256": "1f05c1c4d2887ec1555ac145cc3c2137c995ca9c3e36e2c715739429b0328950"
+    }
+  ],
+  "pass_replay": true
+}

@@ -1,0 +1,5 @@
+n / checked / frozen / max h / long pairs passed 2 20 1 1 1
+n / checked / frozen / max h / long pairs passed 4 60 4 2 4
+n / checked / frozen / max h / long pairs passed 8 140 13 4 13
+edge 16 1 8 8 0.0625 6.25e-05 0.0
+n / checked / frozen / max h / long pairs passed 16 300 36 8 36

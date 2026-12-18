@@ -1,0 +1,19 @@
+Python 3.13.15 pairs 800 sha256 1867c10bac22606be3db9a23b88331d5c1e942eece5e9a554e163aff4bd50fc4
+original 1 100 policy misses 40 false zeros 80
+original 2 100 policy misses 0 false zeros 60
+original 3 100 policy misses 0 false zeros 50
+original 4 100 policy misses 0 false zeros 50
+original 16 100 policy misses 0 false zeros 40
+original 256 100 policy misses 0 false zeros 20
+original 4096 100 policy misses 0 false zeros 10
+original 65536 100 policy misses 0 false zeros 0
+centered 1 100 policy misses 0 false zeros 0
+centered 2 100 policy misses 0 false zeros 0
+centered 3 100 policy misses 0 false zeros 0
+centered 4 100 policy misses 0 false zeros 0
+centered 16 100 policy misses 0 false zeros 0
+centered 256 100 policy misses 0 false zeros 0
+centered 4096 100 policy misses 0 false zeros 0
+centered 65536 100 policy misses 0 false zeros 0
+{"T": 10000, "b": "0x1.8000000000008p+29", "centered": {"exact_gap_over_d": "14757395258967642/147573952589676413741", "policy_error": 2.1206316867458664e-21, "raw": {"column_policy": [0.99995, 5e-05], "duality_gap": 1.1920928955090047e-11, "iterations": 10000, "lower_value": 1.1920332908630371e-07, "row_policy": [0.99995, 5e-05], "upper_value": 1.192152500152588e-07}, "reported_over_d": 0.00010000000000010001}, "d": "0x1.0000000000000p-23", "e": 29, "h": 1, "k": 8, "original": {"exact_gap_over_d": "14757395258967642/147573952589676413741", "policy_error": 2.1206316867458664e-21, "raw": {"column_policy": [0.99995, 5e-05], "duality_gap": 0.0, "iterations": 10000, "lower_value": 805306368.0000011, "row_policy": [0.99995, 5e-05], "upper_value": 805306368.0000011}, "reported_over_d": 0.0}, "s": 1}
+{"T": 10000, "b": "0x1.8000000000009p+29", "centered": {"exact_gap_over_d": "14757395258967642/147573952589676413741", "policy_error": 2.1206316867458664e-21, "raw": {"column_policy": [0.99995, 5e-05], "duality_gap": 1.1920928955090047e-11, "iterations": 10000, "lower_value": 1.1920332908630371e-07, "row_policy": [0.99995, 5e-05], "upper_value": 1.192152500152588e-07}, "reported_over_d": 0.00010000000000010001}, "d": "0x1.0000000000000p-23", "e": 29, "h": 1, "k": 9, "original": {"exact_gap_over_d": "1", "policy_error": 0.49995, "raw": {"column_policy": [0.5, 0.5], "duality_gap": 0.0, "iterations": 10000, "lower_value": 805306368.0000012, "row_policy": [0.5, 0.5], "upper_value": 805306368.0000012}, "reported_over_d": 0.0}, "s": 1}
